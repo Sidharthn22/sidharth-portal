@@ -16,15 +16,17 @@ function Projects() {
 
         <div className="project-content">
           <h3>Phishing Website Detection System</h3>
+
           <p>
-            Engineered a Python-based phishing detection system for URL
-            classification. Performed feature engineering and evaluated
-            machine learning models achieving 86%+ accuracy.
+            Developed a Python-based phishing website detection system that
+            classifies URLs as legitimate or phishing using machine learning
+            algorithms and feature engineering techniques.
           </p>
 
           <p>
-            Integrated real-time email alerts using SMTP and applied
-            backend logic for web-based deployment.
+            Implemented real-time email alerts using SMTP and achieved over
+            86% prediction accuracy through data preprocessing and model
+            evaluation.
           </p>
 
           <div className="tech-stack">
@@ -40,6 +42,44 @@ function Projects() {
       <div className="project-row reverse">
         <div className="project-image">
           <img
+            src="https://images.unsplash.com/photo-1586281380117-5a60ae2050cc"
+            alt="AI Employability System"
+          />
+        </div>
+
+        <div className="project-content">
+          <h3>AI Employability System</h3>
+
+          <p>
+            Developed a full-stack web application that helps job seekers
+            analyze resumes using ATS evaluation and role-based job matching.
+          </p>
+
+          <p>
+            Implemented ATS Resume Checker, Job Match Analysis, resume skill
+            extraction, missing skill detection, personalized recommendations,
+            and deployed the application using Docker, Render, and Vercel.
+          </p>
+
+          <div className="tech-stack">
+            <span>React.js</span>
+            <span>FastAPI</span>
+            <span>Python</span>
+            <span>SQLAlchemy</span>
+            <span>PostgreSQL</span>
+            <span>Docker</span>
+            <span>Render</span>
+            <span>Vercel</span>
+            <span>Git</span>
+            <span>GitHub</span>
+          </div>
+        </div>
+      </div>
+
+      {/* 🔹 Project 3 */}
+      <div className="project-row">
+        <div className="project-image">
+          <img
             src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f"
             alt="Library Management"
           />
@@ -47,52 +87,25 @@ function Projects() {
 
         <div className="project-content">
           <h3>Full Stack Library Management System</h3>
+
           <p>
-            Built a responsive web application using React.js and REST APIs.
-            Implemented role-based authentication for Admin and User.
+            Built a responsive web-based Library Management System using
+            React.js with REST API integration and role-based authentication
+            for Admin and User.
           </p>
 
           <p>
-            Managed 100+ book records with secure CRUD operations and
-            seamless frontend–backend integration.
+            Implemented secure CRUD operations for managing books, users,
+            and transactions while ensuring seamless frontend–backend
+            communication.
           </p>
 
           <div className="tech-stack">
             <span>React.js</span>
             <span>JavaScript</span>
             <span>REST API</span>
-            <span>HTML & CSS</span>
-          </div>
-        </div>
-      </div>
-
-      {/* 🔹 Project 3 (NEW) */}
-      <div className="project-row">
-        <div className="project-image">
-          <img
-            src="https://images.unsplash.com/photo-1586281380117-5a60ae2050cc"
-            alt="Resume Analyzer"
-          />
-        </div>
-
-        <div className="project-content">
-          <h3>Resume Score Analyzer</h3>
-
-          <p>
-            Developed a web-based resume analysis tool that evaluates resumes
-            using keyword matching and scoring algorithms.
-          </p>
-
-          <p>
-            Applied text processing techniques to compare resumes with job
-            descriptions and provide actionable feedback to improve ATS scores.
-          </p>
-
-          <div className="tech-stack">
-            <span>React.js</span>
-            <span>JavaScript</span>
-            <span>Text Processing</span>
-            <span>Algorithm Logic</span>
+            <span>HTML</span>
+            <span>CSS</span>
           </div>
         </div>
       </div>
